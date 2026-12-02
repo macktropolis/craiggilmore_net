@@ -1,6 +1,6 @@
 // Site-wide navigation and social links, shared by the header and footer.
 
-export const STORE_URL = 'https://craiggilmore.square.site';
+export const STORE_URL = 'https://store.craiggilmore.net/s/shop';
 
 // Brevo form for Ethereal release updates: the <form action="…sibforms.com/serve/…">
 // URL from the form's HTML embed code in Brevo (Marketing → Forms). The form must
