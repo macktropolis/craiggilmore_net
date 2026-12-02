@@ -171,6 +171,7 @@ html.menu-open .site-header .logo img { height: 60px; }
 
 /* Portfolio dropdown */
 .nav-has-dropdown { position: relative; }
+.nav-has-dropdown > .nav-link { display: flex; align-items: center; }
 .nav-has-dropdown > .nav-link::after { content: none; }
 
 .nav-caret {
