@@ -1230,18 +1230,6 @@ html.menu-open { overflow: hidden; }
 .footer-copy a { color: var(--text-muted); text-decoration: underline; text-underline-offset: 2px; }
 .footer-copy a:hover { color: var(--text); }
 
-.footer-circa {
-  font-family: var(--font-cond);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--text-dim);
-  white-space: nowrap;
-}
-.footer-circa a { color: var(--text-muted); text-decoration: underline; text-underline-offset: 2px; transition: color 0.15s; }
-.footer-circa a:hover { color: var(--text-muted); }
-
 /* ============================================================
    SCROLL REVEAL ANIMATIONS
    ============================================================ */
